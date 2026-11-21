@@ -22,9 +22,9 @@ Selected for <a href="https://imstat.org/2025/05/15/ims-travel-awards-2025-meet-
 </li>
 </ol>
 
-<b> PhD Dissertation </b>
+<b> [PhD Dissertation] </b>
 
-Data-Adaptive, Robustness-Preserving, and Efficiency-Improving Methodology for Causal Effect Estimation. September 21, 2026. [<a href="https://www.proquest.com/openview/bf1356983ce8be53424a50d74d1b2331/1?pq-origsite=gscholar&cbl=18750&diss=y" target="_blank">ProQuest</a>]
+Data-Adaptive, Robustness-Preserving, and Efficiency-Improving Methodology for Causal Effect Estimation. *Completed at September 21, 2026.* [<a href="https://repository.lib.ncsu.edu/items/2048ce24-6dd2-4ed7-b226-545da6ce2630" target="_blank">NCSU library (free to download)</a>][<a href="https://www.proquest.com/openview/bf1356983ce8be53424a50d74d1b2331/1?pq-origsite=gscholar&cbl=18750&diss=y" target="_blank">ProQuest</a>]
 
 <b> [2026] </b>
 
