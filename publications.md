@@ -6,7 +6,7 @@ slug: /publications
 
 *marks equal contributions; <sup>&dagger;</sup>indicates I am a corresponding author. 
 
-<b> Recent Pre-prints </b>
+<b> [Recent Pre-prints] </b>
 
 <ol>
 <li><b>Liu Y</b>, Levis A, Yang S, and Han L (2026+). <a href="https://arxiv.org/abs/2611.26289" target="_blank"> Causal Effect Estimation Under Uncertain Statistical Surrogacy.</a> Submitted to <em>Biometrika</em>. [<a href="https://arxiv.org/abs/2611.26289" target="_blank">arXiv</a>]
@@ -26,7 +26,7 @@ Selected for <a href="https://imstat.org/2025/05/15/ims-travel-awards-2025-meet-
 
 Data-Adaptive, Robustness-Preserving, and Efficiency-Improving Methodology for Causal Effect Estimation. September 21, 2026. [<a href="https://www.proquest.com/openview/bf1356983ce8be53424a50d74d1b2331/1?pq-origsite=gscholar&cbl=18750&diss=y" target="_blank">ProQuest</a>]
 
-<b> 2026 </b>
+<b> [2026] </b>
 
 <ol>
 <li><b>Liu Y</b>, Levis A, Zhu K, Yang S, Gilbert PB, and Han L (2026). <a href="https://openreview.net/forum?id=aTxnsFFO7t" target="_blank"> Privacy-Protected Causal Survival Analysis Under Distribution Shift.</a> <em>Proceedings of the 14th International Conference on Learning Representations (ICLR)</em>. [<a href="https://openreview.net/forum?id=aTxnsFFO7t" target="_blank">OpenReview</a>][<a href="https://github.com/yiliu1998/FuseSurv" target="_blank">software: FuseSurv</a>]
@@ -45,7 +45,7 @@ Disease Statistics (NERDS) Workshop (2025).</p>
 
 </ol>
 
-<b> 2025 </b>
+<b> [2025] </b>
 
 <ol>
 
@@ -67,7 +67,7 @@ Disease Statistics (NERDS) Workshop (2025).</p>
   
 </ol>
 
-<b> 2024 and earlier </b>
+<b> [2024 and earlier] </b>
 
 <ol>
 
