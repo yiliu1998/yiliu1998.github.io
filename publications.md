@@ -9,7 +9,7 @@ slug: /publications
 <b> [Recent Pre-prints] </b>
 
 <ol>
-<li><b>Liu Y</b>, Levis A, Yang S, and Han L (2027+). <a href="https://arxiv.org/abs/2611.26289" target="_blank"> Causal Effect Estimation Under Uncertain Statistical Surrogacy.</a> Submitted to <em>Biometrika</em>. [<a href="https://arxiv.org/abs/2611.26289" target="_blank">arXiv</a>]
+<li><b>Liu Y</b>, Levis A, Yang S, and Han L (2027+). <a href="https://arxiv.org/abs/2611.26289" target="_blank"> Causal Effect Estimation Under Uncertain Statistical Surrogacy.</a> Submitted for peer-review. [<a href="https://arxiv.org/abs/2611.26289" target="_blank">arXiv</a>]
 </li>
 
 <li><b>Liu Y<sup>&dagger;</sup></b>, Barnhart H, O'Brien S, Lokhnygina Y, and Matsouaka RA (2026+). <a href="https://arxiv.org/abs/2605.27085" target="_blank">Estimation and Inference for Win Measures with Multiple Ordinal Endpoints Subject to Missingness.</a> Pre-print. [<a href="https://arxiv.org/abs/2605.27085" target="_blank">arXiv</a>][<a href="https://github.com/yiliu1998/WinMO" target="_blank">software: WinMO</a>]
